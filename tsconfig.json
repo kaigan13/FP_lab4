@@ -1,0 +1,12 @@
+{
+  "compilerOptions": {
+    "target": "ES2016",
+    "module": "ESNext",
+    "moduleResolution": "node",
+    "outDir": "dist",
+    "strict": true,
+    "lib": ["ES2016", "DOM"]      //поддержка includes и работа с браузером
+  },
+  "include": ["src"]
+}
+

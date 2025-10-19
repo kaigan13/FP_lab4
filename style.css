@@ -1,0 +1,99 @@
+body {
+  font-family: 'Cinzel', serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: radial-gradient(ellipse at center, #0a0a0a 0%, #000 100%);
+  color: #fff;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.title {
+  position: absolute;
+  top: 20px;
+  left: 30px;
+  font-size: 40px;
+  color: #d4af37;
+  text-shadow: 0 0 10px rgba(212, 175, 55, 0.4);
+  letter-spacing: 2px;
+}
+
+.bella-text {
+  color: white;
+  text-align: center;
+  font-family: 'Times New Roman', serif;
+  font-size: 1.5rem;
+  letter-spacing: 1px;
+  margin-bottom: 15px;
+  text-shadow: 0 0 10px crimson, 0 0 20px darkred;
+}
+
+
+.images {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+}
+
+.werewolf {
+  position: absolute;
+  left: 40px;
+  bottom: 20px;
+  height: 600px;
+  opacity: 0.9;
+}
+
+.edward {
+  position: absolute;
+  right: 40px;
+  bottom: 20px;
+  height: 350px;
+  opacity: 0;
+  transition: opacity 2s ease-in-out;
+}
+
+.edward:not(.hidden) {
+  opacity: 1;
+}
+
+
+.calculator {
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 0 10px #ccc;
+  padding: 20px;
+  z-index: 10;
+}
+
+#display {
+  width: 100%;
+  height: 50px;
+  font-size: 24px;
+  margin-bottom: 10px;
+  text-align: right;
+  padding: 5px;
+  background: rgba(255, 255, 255, 0.9);
+  border-radius: 8px;
+  border: none;
+}
+
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 60px);
+  gap: 10px;
+}
+
+button {
+  height: 50px;
+  font-size: 18px;
+  border: none;
+  background: #e0e0e0;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #d0d0d0;
+}
